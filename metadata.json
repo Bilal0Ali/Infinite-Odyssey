@@ -1,0 +1,5 @@
+{
+  "name": "Infinite Odyssey",
+  "description": "An infinite choose-your-own-adventure engine with AI-generated stories, consistent character art, and dynamic inventory tracking.",
+  "requestFramePermissions": []
+}
